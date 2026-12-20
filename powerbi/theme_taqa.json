@@ -1,0 +1,34 @@
+{
+  "name": "TAQA bleu et blanc",
+  "dataColors": [
+    "#00437C",
+    "#1F86C8",
+    "#66A9D6",
+    "#0A2A4A",
+    "#8FBBDD",
+    "#D64545",
+    "#F2A33C"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0A2A4A",
+  "tableAccent": "#00437C",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#00437C" } },
+            "fontSize": 12,
+            "bold": true
+          }
+        ],
+        "background": [
+          {
+            "color": { "solid": { "color": "#FFFFFF" } },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}
