@@ -49,8 +49,8 @@ Aucune donnée réelle n'est publiée.
 ## Installation
 
 ```bash
-git clone https://github.com/REVEX04/Detection-d-anomlies-et-reporting.git
-cd Detection-d-anomlies-et-reporting
+git clone https://github.com/REVEX04/taqa-anomaly-detection-reporting.git
+cd taqa-anomaly-detection-reporting
 python -m pip install -r requirements.txt
 ```
 
